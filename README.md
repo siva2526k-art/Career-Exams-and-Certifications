@@ -135,6 +135,17 @@ python 10_Automation/scripts/build_search_index.py
 
 ---
 
+## 🚀 Active Track (`gate` Branch): GATE CS + DA & AI/ML Hub
+
+- **Dedicated GATE Hub & Drive Library:** [`01_Competitive_Exams/Technical_Exams/GATE/README.md`](01_Competitive_Exams/Technical_Exams/GATE/README.md)
+- **Books & Google Drive Links Index:** [`05_Preparation_Resources/Books/README.md`](05_Preparation_Resources/Books/README.md)
+- **Active Roadmaps (Sem 4 Entry):**
+  - [`Week_00_5_Day_C_and_Python_Bootcamp.md`](05_Preparation_Resources/Learning_Roadmaps/Week_00_5_Day_C_and_Python_Bootcamp.md) *(Current 5-day head-start: 2h C + 2h Python daily)*
+  - [`Week_01_Daily_Timetable.md`](05_Preparation_Resources/Learning_Roadmaps/Week_01_Daily_Timetable.md) *(Next week: Discrete Math + C DSA + Python DSA)*
+  - [`GATE_CS_First_Then_DA_Merged_Portions_Plan.md`](05_Preparation_Resources/Learning_Roadmaps/GATE_CS_First_Then_DA_Merged_Portions_Plan.md)
+
+---
+
 ## 🤝 Contributing
 
 Contributions are warmly welcomed! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) for guidelines on adding new examinations, updating outdated notification cycles, submitting certification rubrics, and adhering to schema constraints.
