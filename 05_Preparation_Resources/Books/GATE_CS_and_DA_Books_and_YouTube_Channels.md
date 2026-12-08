@@ -52,6 +52,32 @@
 
 ---
 
+## Topic-Wise & Year-Tagged GATE PYQ Books *(JEE Disha/PW Book Format)*
+
+If you want exact **chapter-wise + micro-topic-wise sorting with `[Year - Set]` tags** and trend analysis (just like Physics Wallah / Disha JEE PYQ books), use these exact resources:
+
+### 1. For GATE CS (Computer Science & IT)
+1. **GATE Overflow (GO) Topic-Wise Compilations (Free Official PDFs / Printed Volumes)** — *Top Accuracy & Depth*
+   - **Organization:** Micro-topic sorted (e.g., *Propositional Logic*, *C Pointers*, *AVL Rotations*) with exact `[GATE Year - Set]` tags on every question.
+   - **Why it beats commercial books:** Zero wrong answers (peer-reviewed by AIR 1–100 rankers), shows **multiple solution methods** per problem, and flags ambiguous/cancelled GATE questions.
+   - **Also includes:** Overlapping TIFR / ISI / ISRO questions clearly separated.
+2. **MADE EASY — Topic-wise Previous GATE Solved Papers (CS & IT)** — *Best Physical Book Quality*
+   - **Format:** Clean chapter-wise & topic-wise book with **30+ Years** of GATE questions, chapter weightage trend tables, and printed `[Year]` tags.
+   - **Best for:** Screen-free offline solving during daily Slot 1 & Slot 2A.
+   - **Watch out:** Cross-check occasional calculation/key typos on **GATE Overflow (`gateoverflow.in`)**.
+3. **GATE Wallah (PW) — Topic-Wise GATE PYQ Books (CS & IT)** — *Familiar JEE PW Style & Budget*
+   - **Format:** Structured directly like PW JEE PYQ books (chapter analysis, topic tags, year tags, step-by-step solutions) at a lower price point.
+   - **Watch out:** Primarily focuses on recent ~15–18 years (2008 onward) and misses some older classic pre-2008 conceptual questions that MADE EASY and GATE Overflow include.
+
+### 2. For GATE DA (Data Science & AI)
+Because GATE DA started in 2024, there are only 3 official PYQ years (2024, 2025, 2026):
+1. **MADE EASY — GATE DA Practice & PYQ Book (~1800+ Solved Questions)**
+   - **Format:** Strictly topic-wise aligned to the 7 GATE DA sections + General Aptitude, including official GATE DA PYQs tagged by year alongside JEE/GATE-caliber MSQ and NAT practice sets for ML, AI, Statistics, and Python.
+2. **GO Classes (GATE DA Test/DPP Archive) + GATE Overflow**
+   - Best free/digital route to pull overlapping Linear Algebra, Probability, Calculus, Algorithms, and DBMS PYQs from GATE CS/MA/ST papers with verified discussions.
+
+---
+
 ## Mandatory Free Practice Platforms (Use Alongside Every Subject)
 1. **GATE Overflow (`gateoverflow.in`):** Every previous year GATE CS & DA question (1987–Present) with mathematically verified proofs and discussions.
 2. **LeetCode (`leetcode.com`):** Use strictly for **Slot 2B (Python DSA)** — filter by Easy/Medium on Arrays, Stacks, Linked Lists, Trees, Heaps, Hash Maps.
