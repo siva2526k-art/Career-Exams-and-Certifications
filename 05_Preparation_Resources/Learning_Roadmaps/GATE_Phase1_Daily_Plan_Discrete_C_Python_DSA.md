@@ -121,6 +121,27 @@ Follow these 4 phases strictly in order:
 
 ---
 
+> **Strategy Rule:** Use **C in Slot 2A** purely to understand memory, pointers, internals, and GATE CS code-tracing questions. Use **Python in Slot 2B** as your fast problem-solving & interview coding language (`list`, `dict`, `set`, `deque`, `heapq`). Do **not** grind LeetCode in C!
+
+---
+
+## 10-Week Synchronized Execution Plan
+
+| Week | **Slot 1 (60m): Discrete Math** | **Slot 2A (60m): C Internals & GATE CS** | **Slot 2B (30m): Python Coding & DSA** | **Weekend (45m)** |
+| :--- | :--- | :--- | :--- | :--- |
+| **Week 1** | Propositional Logic, Truth Tables, CNF/DNF, Inference Rules | C Basics: Data types, Precedence, Bitwise, `switch`/Loops | Python Core: Dynamic typing, Strings, Slicing, Loops, Functions | Logic PYQs + Aptitude |
+| **Week 2** | First-Order Logic ($\forall, \exists$, Nested Quantifiers) | C Functions, Storage Classes (`static`, `extern`), Recursion Stack | Python Internals: `list`, `tuple`, `dict`, `set` complexities + Comprehensions | FOL PYQs + Trace C Recursion |
+| **Week 3** | Set Theory, Binary Relations & Properties | C **Pointers**, Pointer Arithmetic, 1D/2D Arrays, Strings (`char*`) | Python Lists & Two-Pointer / Sliding Window Problems | C Pointer GATE PYQs |
+| **Week 4** | Equivalence Relations, Partitions, Posets, Hasse Diagrams | `struct` vs `union`, Dynamic Memory (`malloc`/`free`), 1D/Row-Major Arrays | Python Classes (`Node`), OOP Basics & Recursion Practice | Poset/Relation PYQs |
+| **Week 5** | Lattices & Functions (Injective, Surjective, Bijective) | **Linked Lists** in C (Singly, Doubly, Circular via `struct` + pointers) | Linked Lists in Python (Reversal, Cycle detection, Merge sorted) | Lattice + LL PYQs |
+| **Week 6** | Algebraic Structures (Monoids, Groups, Subgroups, Lagrange) | **Stacks & Queues** in C (Circular Queue, Infix-to-Postfix, Postfix Eval) | Stacks/Queues using `deque` (Valid Parentheses, Next Greater, Postfix) | Group Theory + Stack PYQs |
+| **Week 7** | Counting, Permutations/Combinations, Pigeonhole Principle | **Binary Trees** in C (Node formulas, Traversals, Tree Reconstruction) | Tree Traversals in Python (`TreeNode`, Recursive DFS + BFS with `deque`) | Combinatorics PYQs |
+| **Week 8** | Inclusion-Exclusion, Derangements, Recurrence Relations | **BST & AVL Trees** (Deletion cases, LL/RR/LR/RL rotations, B/B+ Basics) | BST Coding Problems in Python (Validate BST, LCA, Kth Smallest) | Recurrence + AVL PYQs |
+| **Week 9** | Graph Basics, Handshaking Lemma, Bipartite, Spanning Trees | **Binary Heaps** (Array mapping, `build_heap` $O(n)$, Heapsort) | Python `heapq` Module (Top-K Elements, Merge K Sorted, Min/Max Heap) | Graph + Heap PYQs |
+| **Week 10** | Eulerian, Hamiltonian, Planarity ($V-E+F=2$), Coloring | **Hashing** (Chaining, Linear/Quadratic Probing, Double Hashing) | Python `dict`/`Counter`/`defaultdict` Patterns + Adjacency List BFS/DFS | Full Phase 1 Revision Test |
+
+---
+
 ## Checkpoints: How You Know You Are Done With Phase 1
 - **Discrete Math:** Can solve all previous 15 years of GATE CS Discrete Math PYQs cleanly (especially FOL quantifiers, Posets/Lattices, Counting, and Graph Euler/Planarity).
 - **C & DSA (CS):** Can trace tricky C pointer + static recursion snippets on paper without running a compiler, and hand-trace AVL rotations, BST deletions, heapify, and hash probing.
