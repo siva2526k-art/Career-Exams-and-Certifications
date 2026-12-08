@@ -34,3 +34,6 @@ ENV/
 *.swo
 .DS_Store
 Thumbs.db
+
+# Downloaded large study PDFs (kept locally, not committed to Git)
+*.pdf
