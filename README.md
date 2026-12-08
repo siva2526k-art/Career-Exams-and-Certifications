@@ -137,6 +137,7 @@ python 10_Automation/scripts/build_search_index.py
 
 ## 🚀 Active Track (`gate` Branch): GATE CS + DA & AI/ML Hub
 
+- **Active Daily Coding & Notes Workspace:** [`GATE-CS-DA-Prep-Hub`](https://github.com/siva2526k-art/GATE-CS-DA-Prep-Hub) *(Daily C, Python, DSA, PYQ error logs & mock scores)*
 - **Dedicated GATE Hub & Drive Library:** [`01_Competitive_Exams/Technical_Exams/GATE/README.md`](01_Competitive_Exams/Technical_Exams/GATE/README.md)
 - **Books & Google Drive Links Index:** [`05_Preparation_Resources/Books/README.md`](05_Preparation_Resources/Books/README.md)
 - **Active Roadmaps (Sem 4 Entry):**

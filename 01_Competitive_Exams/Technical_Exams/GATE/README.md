@@ -2,6 +2,8 @@
 
 > **Living Roadmap, Google Drive Book Library & Progress Tracker** for **GATE Computer Science (`CS`)** + **GATE Data Science & Artificial Intelligence (`DA`)**.  
 > **Current State (Last Updated: 2026-12-08):** Engineering **End of 3rd Semester / Entering 4th Semester (AI & ML Track)** — Starting **Week 0 (5-Day C + Python Bootcamp)** followed by **Week 1 (Discrete Math + C DSA + Python DSA)**.
+>
+> 💻 **Active Daily Coding & Study Notes Repository:** [`GATE-CS-DA-Prep-Hub`](https://github.com/siva2526k-art/GATE-CS-DA-Prep-Hub) *(Separate personal practice repo for daily C/Python code, LeetCode solutions, PYQ error logs, and NPTEL notes)*
 
 ---
 
