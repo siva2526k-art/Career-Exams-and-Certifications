@@ -128,6 +128,29 @@ Once Phase 1 is finished, **75%–85% of GATE DA (Math, Python DSA, DBMS/Warehou
 
 ---
 
+## Smart Execution Strategy: Daily 1-Hour Math + Block 2 First, Then Block 3
+
+Do **NOT** finish all of Block 2 & 3 before touching Math. Instead, run a **hybrid parallel split**:
+
+### 1. Why "1 Hour Daily Maths" in Parallel Beats Postponing Math
+- **High Combined Weightage:** Math is **13–15 marks in GATE CS** and **~35–40 marks in GATE DA**.
+- **Prerequisite Effect:** Discrete Math (logic, induction, graphs, combinatorics) directly supports **Algorithms, TOC, and COA**; Linear Algebra + Calculus + Probability directly power **Machine Learning** (PCA, SVM, Ridge, Gradient Descent).
+- **Habit Over Cramming:** 1 hour daily prevents math fatigue and builds calculation speed steadily across semesters.
+
+### 2. Ideal Daily Time Split (~2 to 2.5 Hours/Day During College)
+- **Slot 1 (45–60 mins daily — Morning or First Slot): Block 1 (Math)**
+  - Sequence: **Discrete Math (Logic -> Sets/Relations -> Graphs/Combinatorics)** $\rightarrow$ **Linear Algebra** $\rightarrow$ **Probability & Statistics** $\rightarrow$ **Calculus & Optimization**.
+- **Slot 2 (60–90 mins daily): Core Technical (Block 2 First, Then Block 3)**
+  - **First (Block 2 — High ROI & Sem 4 Alignment):** Programming & DSA (C + Python) $\rightarrow$ Algorithms $\rightarrow$ DBMS + Warehousing/OLAP.
+  - **Next (Block 3 — Exact Dependency Order):**
+    1. **Digital Logic** $\rightarrow$ **Computer Organization & Architecture (COA)** *(COA builds directly on Digital Logic)*
+    2. **Operating Systems (OS)** *(connects naturally after COA & DBMS)*
+    3. **Theory of Computation (TOC)** $\rightarrow$ **Compiler Design** *(Compilers depend directly on TOC)*
+    4. **Computer Networks (CN)**
+- **Slot 3 (Weekend / 15 mins daily): General Aptitude** (easy 15/15 scoring habit via PYQs).
+
+---
+
 ## Smart Execution Note (For Your Semester 4–8 Plan)
 - Your **NPTEL AI Domain** courses (*AI: Search Methods* in Sem 4 + *Introduction to Machine Learning* in Sem 5) naturally cover **100% of Phase 2's Remaining DA Units**!
 - Meanwhile, focusing your GATE prep time on **Phase 1 (CS + DA Math/Python/SQL Upgrades)** sets you up to sit confidently for **both GATE CS and GATE DA** in February 2028 (3rd Year) and February 2029 (4th Year).
