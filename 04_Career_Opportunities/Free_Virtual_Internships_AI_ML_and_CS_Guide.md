@@ -12,6 +12,13 @@
 | **IBM SkillsBuild & Edunet Foundation (AICTE)** | **IBM**, Edunet Foundation, AICTE | **6 Weeks** *(Mentor-guided + Capstone)* | **100% Free** (All B.E./B.Tech years; check Unstop / AICTE) | • **AI & Machine Learning**<br>• **Cloud & Generative AI**<br>• **Cybersecurity** | [internship.aicte-india.org](https://internship.aicte-india.org/) |
 | **Infosys Springboard Virtual Internship** | **Infosys** | **4–8 Weeks** | **100% Free** *(Open to all students completing prerequisite path)* | • Python for Data Science<br>• Machine Learning & Deep Learning<br>• NLP & Applied GenAI | Infosys Springboard Portal |
 
+4. **Cisco – AICTE Virtual Internship Program (VIP) & Cisco NetAcad:**
+   * **Portals:** [internship.aicte-india.org](https://internship.aicte-india.org/) + [netacad.com](https://www.netacad.com/)
+   * **Academic Eligibility:** **1st, 2nd, or 3rd-year students** in B.E./B.Tech, MCA, BCA, or B.Sc. *(Final-year 4th-year students are NOT eligible — entering 4th semester puts you in the ideal window!)*.
+   * **College Requirement:** Your institution generally needs to be affiliated with **Cisco Networking Academy (NetAcad)** so an academy instructor guides your cohort.
+   * **Main Tracks:** **Networking** (Packet Tracer), **Cybersecurity** (*Intro to Cybersecurity*, *Cybersecurity Essentials*), **Python & Data Science** (*Python Essentials 1 & 2*, *Data Science Essentials with Python* using Pandas/Matplotlib).
+   * **Self-Paced Free Alternative (Zero College Tie-Up Needed):** Anyone can sign up directly on **Cisco NetAcad (`netacad.com`)** for free verified digital badges in *Python Essentials 1 & 2* (aligned with OpenEDG PCEP/PCAP) and *Data Science Essentials with Python* (~40 hrs).
+
 > **Why Tier 1 Matters in Tamil Nadu / Anna University Colleges:** AICTE-verified virtual internships (Google-EduSkills, AWS-EduSkills, IBM-Edunet) typically qualify cleanly for mandatory **college summer/semester internship credits**! Check with your department **Placement Cell / AICTE SPOC** so your college registers under EduSkills if not already listed.
 
 ### Exact Eligibility, Prerequisites & Completion Requirements (Tier 1)
