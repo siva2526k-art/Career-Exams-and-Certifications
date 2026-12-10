@@ -30,9 +30,14 @@
    * **Completion Requirements (6 Weeks):** Complete required IBM SkillsBuild modules, attend mentor-led sessions, pass assessments, and submit the capstone project.
 
 3. **Infosys Springboard Virtual Internship:**
+   * **Portal:** [infyspringboard.onwingspan.com](https://infyspringboard.onwingspan.com/web/en/login)
    * **Academic Status:** Class 12 passed + **currently pursuing or completed UG/PG degree** (B.E./B.Tech, BCA, MCA, B.Sc., etc.). **Working professionals are NOT eligible.** No minimum CGPA or prior work experience required.
-   * **Crucial Pre-Requisite Gate:** Before moving to the live project cohort, applicants **must finish Infosys's designated prerequisite courses/learning path** inside the Springboard portal by the cohort cutoff date *(e.g., Python / AI track prerequisites)*.
-   * **Completion Requirements:** Stable laptop & internet for coding labs, active participation in virtual mentor sessions, and final project evaluation.
+   * **Step-by-Step Application Flow:**
+     1. **Register / Sign Up** on `infyspringboard.onwingspan.com` using your **legal name** (for certificates), email, and college details *(add Institute Code if provided by your college SPOC)*. Verify OTP.
+     2. **Open the Virtual Internship Banner / Section** on your learner dashboard to check open cohort windows (e.g., AI, Python for Data Science, NLP, Full Stack).
+     3. **Complete Mandatory Prerequisite Courses:** Finish every prerequisite course mapped to your chosen AI/Python track and earn those completion certificates *before* the cohort deadline.
+     4. **Select a Problem Statement & Apply:** Choose your technology track and submit your application for a specific project problem statement.
+     5. **Execute & Submit Project (~8 Weeks):** Complete mentor-guided labs and upload your final project report/deliverables on the portal to earn the verified **Infosys Springboard Virtual Internship Certificate**.
 
 ---
 
