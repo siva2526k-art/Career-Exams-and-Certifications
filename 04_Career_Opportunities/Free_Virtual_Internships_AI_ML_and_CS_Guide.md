@@ -14,6 +14,26 @@
 
 > **Why Tier 1 Matters in Tamil Nadu / Anna University Colleges:** AICTE-verified virtual internships (Google-EduSkills, AWS-EduSkills, IBM-Edunet) typically qualify cleanly for mandatory **college summer/semester internship credits**! Check with your department **Placement Cell / AICTE SPOC** so your college registers under EduSkills if not already listed.
 
+### Exact Eligibility, Prerequisites & Completion Requirements (Tier 1)
+
+1. **AICTE – EduSkills Virtual Internship *(Google AI-ML / AWS AI-ML)*:**
+   * **Academic Status:** Currently pursuing **B.E./B.Tech, M.E./M.Tech, MCA, or Diploma** (any engineering branch and any academic year — ideal starting Sem 4).
+   * **Crucial Institutional Requirement:** **Your college MUST be an active member of the EduSkills Foundation** and have a designated Faculty Coordinator / TPO on the EduSkills portal *(non-member college applications are rejected during verification)*.
+   * **Technical Prerequisites:** Foundational Python / programming basics; no minimum CGPA bar.
+   * **Completion Requirements (8 Weeks):**
+     1. Phase 1 (Weeks 1–4): Complete all assigned self-paced LMS modules (AWS Academy or Google Developers training) + pass internal milestone quizzes.
+     2. Phase 2 (Weeks 5–8): Build and submit the guided capstone project within deadline to earn the joint **AICTE + EduSkills + Partner** certificate.
+
+2. **IBM SkillsBuild & Edunet Foundation *(AICTE)*:**
+   * **Academic Status:** Open to **UG / PG / Diploma students** enrolled in any AICTE-approved/recognized institution across India (all years & branches).
+   * **Account Prerequisites:** Must register on **both** the **AICTE National Internship Portal** and **IBM SkillsBuild** using matching student details (does not strictly require a private EduSkills college subscription).
+   * **Completion Requirements (6 Weeks):** Complete required IBM SkillsBuild modules, attend mentor-led sessions, pass assessments, and submit the capstone project.
+
+3. **Infosys Springboard Virtual Internship:**
+   * **Academic Status:** Class 12 passed + **currently pursuing or completed UG/PG degree** (B.E./B.Tech, BCA, MCA, B.Sc., etc.). **Working professionals are NOT eligible.** No minimum CGPA or prior work experience required.
+   * **Crucial Pre-Requisite Gate:** Before moving to the live project cohort, applicants **must finish Infosys's designated prerequisite courses/learning path** inside the Springboard portal by the cohort cutoff date *(e.g., Python / AI track prerequisites)*.
+   * **Completion Requirements:** Stable laptop & internet for coding labs, active participation in virtual mentor sessions, and final project evaluation.
+
 ---
 
 ## Tier 2: Global MNC Free Virtual Job Simulations (**The Forage**)
